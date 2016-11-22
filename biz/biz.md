@@ -140,7 +140,33 @@
 
 	GET /public/payments
 
+无输入参数
 
+|    输出json    | 类型 |       说明       |
+|----------------|------|------------------|
+| payments(data) | 列表 | 支付宝方式列表   |
+| id             | 单值 | 支付方式id       |
+| name           | 单值 | 支付方式名称     |
+| logo           | 单值 | 支付方式logo     |
+| title          | 单值 | 支付方式标题说明 |
+
+      
+```json
+    "data":[
+        {
+            "id":"2",
+            "name":"微信支付",
+            "logo":"http://img.test.com/wechatPay.png",
+            "title":"支持4.0版本以上的微信使用",
+        },
+        {
+            "id":"3",
+            "name":"支付宝支付",
+            "logo":"http://img.test.com/anyPay.png",
+            "title":"需要安装支付宝支付服务",
+        },......
+    ]
+```
 
 
 ## 2. 帐户管理
