@@ -25,9 +25,7 @@
  - [3.5 发起转账 /operation/transfer](#35-发起转账)
  - [3.6 补贴 /operation/allowance](#36-补贴)
 
-
-
- ## 0. 总则
+## 0. 总则
 
 ### 0.1 说明
 
