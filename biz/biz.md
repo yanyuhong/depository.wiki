@@ -187,7 +187,7 @@
 ```json
 "data": {       
     "amount": "300",
-    "cardList"[
+    "cardList":[
         {
             "num":"58856i88579257"
         }
