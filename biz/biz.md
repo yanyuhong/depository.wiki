@@ -150,20 +150,20 @@
 
       
 ```json
-    "data":[
-        {
-            "id":"2",
-            "name":"微信支付",
-            "logo":"http://img.test.com/wechatPay.png",
-            "title":"支持4.0版本以上的微信使用",
-        },
-        {
-            "id":"3",
-            "name":"支付宝支付",
-            "logo":"http://img.test.com/anyPay.png",
-            "title":"需要安装支付宝支付服务",
-        },......
-    ]
+"data":[
+    {
+        "id":"1",
+        "name":"微信支付",
+        "logo":"http://img.test.com/wechatPay.png",
+        "title":"支持4.0版本以上的微信使用",
+    },
+    {
+        "id":"2",
+        "name":"支付宝支付",
+        "logo":"http://img.test.com/anyPay.png",
+        "title":"需要安装支付宝支付服务",
+    },......
+]
 ```
 
 
@@ -186,11 +186,14 @@
 
 ```json
 "data": {       
-    "amount": "300¥",
-    "cardList"{
-        "num":"72378462727348"
-    }
+    "amount": "300",
+    "cardList":[
+        {
+            "num":"58856i88579257"
+        }
+    ]
 }
+```
 
 
 ### 2.2 新建帐户 
